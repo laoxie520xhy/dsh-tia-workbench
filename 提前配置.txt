@@ -1,0 +1,13 @@
+按 Win + X → 选「终端(管理员)」
+
+net localgroup "Siemens TIA Openness" "用户名" /add
+用户名自己去C盘找
+
+net localgroup "Siemens TIA Openness"
+这是验证
+
+注销或重启
+
+whoami /groups | findstr Openness
+这是最终确认
+看见在组里就成功了
