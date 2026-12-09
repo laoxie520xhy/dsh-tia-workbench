@@ -1,4 +1,7 @@
-﻿* text=auto
-*.tgz binary
-*.zip binary
+# 文本文件：入库统一 LF
+* text=auto
 *.md text eol=lf
+# 二进制/需保持原始字节的文件：禁止任何换行符转换
+*.tgz -text
+*.zip -text
+*.txt -text
