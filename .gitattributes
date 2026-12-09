@@ -1,0 +1,4 @@
+﻿* text=auto
+*.tgz binary
+*.zip binary
+*.md text eol=lf
